@@ -1,5 +1,12 @@
-BLACKTHORN ARENA: REFORGED — SAVE EDITOR v0.8 (COMBAT + APPEARANCE)
-==================================================================
+VERSION 0.9 APPEARANCE TAB
+- Select a gladiator, then open Appearance. Double-click any wardrobe slot to edit its UMA recipe string.
+- Bra and UnderCloth are included when present; e.g. F_Bra01_Recipe and FemaleUnderwear2.
+- Empty text clears the reference in the saved wardrobe. The game may regenerate it; invalid recipe names may cause missing visuals.
+- Continue to make a backup before editing. This does not repair modified game resource files.
+
+
+SAVE EDITOR v0.8 (BODY PROPORTIONS, COMBAT, APPEARANCE)
+---------------------
 
 * Combat tab replaces Weapon mastery and has three sections:
   Base Stats (BS), Weapon Mastery, and Class Skills.
@@ -16,9 +23,6 @@ BLACKTHORN ARENA: REFORGED — SAVE EDITOR v0.8 (COMBAT + APPEARANCE)
 * Unknown equipment quality was left unspecified; do not assume rarity.
 * Previous save backups, atomic file writes, and RoleLib support remain intact.
 
-RETAINED FROM PREVIOUS v0.8 BUILD — BODY PROPORTIONS
-============================================================
-
 NEW: Body proportions tab. Select a gladiator to view all existing UMA DNA sliders
 (height, eyeSpacing, breastSize, gluteusSize, breastCleavage, and others).
 Double-click a row or press Edit selected proportion to set an integer 0–255.
@@ -27,10 +31,7 @@ before editing. Not every NPC has a UMA recipe; those characters show no sliders
 
 The current package includes 147 cataloged item IDs.
 
-BLACKTHORN ARENA: REFORGED — SAVE EDITOR v0.7 (ABILITY UPDATE)
-============================================
-
-ABILITY UPDATE (v0.7)
+INVENTORY, ITEM CATALOG, ABILITY UPDATE (v0.7)
 ---------------------
 * New buff IDs: HealingLight and EnvenomedWeapon.
 * HealingLight: level 1/2/3 grants +4/+6/+8 HP restoration and
@@ -76,6 +77,8 @@ BUFF EDITING QUICK START
 3. Select the desired ID and click Choose selected.
 4. Save Changes and inspect the result in-game.
 5. For an existing temporary effect, use Make permanent to set duration=-1.
+
+V 5 and 6 skipped due to being rolled into V7 update
 
 NEW IN v0.4 — TRAIT DATABASE AND SEARCH
 -----------------------------------------
@@ -179,25 +182,3 @@ exactly as it appears in the saved buffs array and set key_verified=true.
 
 This ZIP does not contain the user's save or library file. The program only
 reads and edits a file selected explicitly by the user.
-
-
-V0.7 — INVENTORY / ITEM CATALOG
---------------------------------
-Open an arena save and create a backup. Use the Inventory tab to browse all
-shared troop inventory stacks, filter by item name or ID, click the Slot heading
-to toggle numeric slot sorting (ascending/descending), add an item by numeric
-ID, select a catalog item, edit a stack quantity, or remove a stack. Add Item
-creates a new stack at the lowest free nonnegative slot with isNew=true.
-Other stacks and their slot indices are left unchanged. In-game stacking and
-inventory capacity constraints are not yet known: test edited saves in-game.
-The 24 discovered crafting materials, gems and foods have been added to the
-existing 32 equipment catalog entries. Uncataloged IDs are still editable.
-RoleLib files have no troop inventory; these controls are disabled for RoleLib.
-Buff and trait selection show names and effects, without verification tags.
-
-
-VERSION 0.9 — APPEARANCE TAB
-- Select a gladiator, then open Appearance. Double-click any wardrobe slot to edit its UMA recipe string.
-- Bra and UnderCloth are included when present; e.g. F_Bra01_Recipe and FemaleUnderwear2.
-- Empty text clears the reference in the saved wardrobe. The game may regenerate it; invalid recipe names may cause missing visuals.
-- Continue to make a backup before editing. This does not repair modified game resource files.
